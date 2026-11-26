@@ -11,10 +11,9 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  // Theme initialization
+  // Theme initialization (defaults to soft charcoal-black)
   const savedTheme = localStorage.getItem("portfolio-theme");
-  const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  root.setAttribute("data-theme", savedTheme || (prefersDark ? "dark" : "light"));
+  root.setAttribute("data-theme", savedTheme || "dark");
 
   if (themeToggle) {
     themeToggle.addEventListener("click", () => {
@@ -58,6 +57,21 @@
         const visible = filter === "all" || category === filter;
         card.classList.toggle("is-hidden", !visible);
       });
+    });
+  });
+
+  // Mouse-tracking glow across portfolio cards
+  const hoverCards = document.querySelectorAll(
+    ".hero-card, .skill-card, .project-showcase, .timeline-card, .cert-card, .edu-card, .contact-banner"
+  );
+
+  hoverCards.forEach((card) => {
+    card.addEventListener("pointermove", (event) => {
+      const rect = card.getBoundingClientRect();
+      const x = ((event.clientX - rect.left) / rect.width) * 100;
+      const y = ((event.clientY - rect.top) / rect.height) * 100;
+      card.style.setProperty("--mx", `${x.toFixed(1)}%`);
+      card.style.setProperty("--my", `${y.toFixed(1)}%`);
     });
   });
 
