@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Don Elijah L. Privado — Information Technology Portfolio</title>
+  <meta
+    name="description"
+    content="Online portfolio and resume of Don Elijah L. Privado, Information Technology student at Manuel S. Enverga University Foundation."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Don Elijah L. Privado home">
+        <span class="brand-mark" aria-hidden="true">DP</span>
+        <span class="brand-text">Don Elijah L. Privado</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#project">Project</a>
+        <a href="#experience">Experience</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <span class="theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+
+        <a
+          class="btn btn-primary btn-sm"
+          href="./Don_Elijah_Privado_Resume.pdf"
+          download="Don_Elijah_Privado_Resume.pdf"
+        >
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Resume PDF</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero / About -->
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Information Technology Student • BSIT (2023 – 2027 Expected)
+          </div>
+
+          <h1>Don Elijah L. Privado</h1>
+
+          <p class="hero-lead">
+            Information Technology student at
+            <strong>Manuel S. Enverga University Foundation</strong> with academic and project
+            experience in web and mobile application development, database management, and
+            API-based systems.
+          </p>
+
+          <p class="hero-summary">
+            Familiar with JavaScript, HTML, Java, Flutter, SwiftUI, Django, Firebase, SQL, and
+            Linux. A detail-oriented team player with strong communication skills, problem-solving
+            ability, and experience supporting laboratory and classroom operations.
+          </p>
+
+          <div class="hero-cta">
+            <a
+              class="btn btn-primary"
+              href="./Don_Elijah_Privado_Resume.pdf"
+              download="Don_Elijah_Privado_Resume.pdf"
+            >
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Resume (PDF)
+            </a>
+
+            <a class="btn btn-secondary" href="./resume.html" target="_blank" rel="noopener">
+              View Printable Resume
+            </a>
+
+            <a class="btn btn-ghost" href="#project">Explore Capstone Project</a>
+          </div>
+
+          <div class="hero-meta">
+            <a class="meta-chip" href="mailto:donprivado7@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <span>donprivado7@gmail.com</span>
+            </a>
+
+            <button type="button" class="meta-chip" id="copy-email-btn" data-email="donprivado7@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span>Copy Email</span>
+            </button>
+
+            <a
+              class="meta-chip"
+              href="#contact"
+              id="linkedin-link"
+              title="Update with your LinkedIn profile URL"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <span>LinkedIn Profile</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick Profile Overview">
+          <div class="card-header-row">
+            <span class="mono-label">PROFILE // SNAPSHOT</span>
+            <span class="badge-accent">BSIT Student</span>
+          </div>
+          <dl class="snapshot-list">
+            <div>
+              <dt>University</dt>
+              <dd>Manuel S. Enverga University Foundation</dd>
+            </div>
+            <div>
+              <dt>Degree Track</dt>
+              <dd>B.S. in Information Technology (2023 – 2027 Expected)</dd>
+            </div>
+            <div>
+              <dt>Focus Areas</dt>
+              <dd>Web &amp; Mobile Development, Databases, REST APIs</dd>
+            </div>
+            <div>
+              <dt>Recent Role</dt>
+              <dd>Student Assistant | BED Laboratory Assistant (Aug – Dec 2025)</dd>
+            </div>
+            <div>
+              <dt>Capstone Project</dt>
+              <dd>Slaughterhouse Market Monitoring (Web &amp; Mobile)</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Capabilities</span>
+            <h2>Technical Skills</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter skills by category">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-tab" data-filter="web" role="tab" aria-selected="false">Programming &amp; Web</button>
+            <button type="button" class="filter-tab" data-filter="mobile" role="tab" aria-selected="false">Mobile</button>
+            <button type="button" class="filter-tab" data-filter="backend" role="tab" aria-selected="false">Database &amp; Backend</button>
+            <button type="button" class="filter-tab" data-filter="tools" role="tab" aria-selected="false">Platforms &amp; Tools</button>
+            <button type="button" class="filter-tab" data-filter="professional" role="tab" aria-selected="false">Professional</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card" data-category="web">
+            <div class="skill-card-top">
+              <h3>Programming &amp; Web</h3>
+              <span class="skill-count">5</span>
+            </div>
+            <ul class="tag-list">
+              <li>JavaScript</li>
+              <li>HTML</li>
+              <li>Java</li>
+              <li>Django</li>
+              <li>REST API fundamentals</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="mobile">
+            <div class="skill-card-top">
+              <h3>Mobile Development</h3>
+              <span class="skill-count">4</span>
+            </div>
+            <ul class="tag-list">
+              <li>Flutter</li>
+              <li>SwiftUI</li>
+              <li>Kotlin</li>
+              <li>Jetpack Compose</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="backend">
+            <div class="skill-card-top">
+              <h3>Database &amp; Backend</h3>
+              <span class="skill-count">6</span>
+            </div>
+            <ul class="tag-list">
+              <li>MySQL</li>
+              <li>MongoDB</li>
+              <li>Firebase Authentication</li>
+              <li>Cloud Firestore</li>
+              <li>Node.js</li>
+              <li>Express</li>
+            </ul>
+          </article>
+
+          <article class="skill-card" data-category="tools">
+            <div class="skill-card-top">
+              <h3>Platforms &amp; Tools</h3>
+              <span class="skill-count">3</span>
+            </div>
+            <ul class="tag-list">
+              <li>Linux command line</li>
+              <li>Microsoft Office</li>
+              <li>Outlook</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card-wide" data-category="professional">
+            <div class="skill-card-top">
+              <h3>Professional Skills</h3>
+              <span class="skill-count">5</span>
+            </div>
+            <ul class="tag-list">
+              <li>Problem-solving</li>
+              <li>Communication</li>
+              <li>Teamwork</li>
+              <li>Time management</li>
+              <li>Attention to detail</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Project -->
+    <section class="section section-alt" id="project">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Academic Project</span>
+            <h2>Featured Capstone Project</h2>
+          </div>
+        </div>
+
+        <article class="project-showcase">
+          <div class="project-main">
+            <div class="project-badges">
+              <span class="badge-accent">Capstone Project</span>
+              <span class="badge-outline">Shared Web &amp; Mobile Platform</span>
+            </div>
+
+            <h3>
+              Web and Mobile-Based Slaughterhouse Market Monitoring for Local Government Meat
+              Distribution
+            </h3>
+
+            <p class="project-desc">
+              Contributing to a shared web and mobile platform designed to support slaughterhouse
+              record management and local government meat distribution monitoring.
+            </p>
+
+            <div class="project-modules">
+              <h4>Core Platform Modules</h4>
+              <div class="module-grid">
+                <div class="module-item">
+                  <span class="module-index">01</span>
+                  <span>Animal and slaughter records</span>
+                </div>
+                <div class="module-item">
+                  <span class="module-index">02</span>
+                  <span>Vendor information</span>
+                </div>
+                <div class="module-item">
+                  <span class="module-index">03</span>
+                  <span>Delivery monitoring</span>
+                </div>
+                <div class="module-item">
+                  <span class="module-index">04</span>
+                  <span>Invoices and payments</span>
+                </div>
+                <div class="module-item">
+                  <span class="module-index">05</span>
+                  <span>Administrative reports</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="project-stack-panel" aria-label="Project technology stack">
+            <h4>Technology Stack</h4>
+
+            <div class="stack-group">
+              <span class="stack-label">Web Frontend</span>
+              <div class="tag-list">
+                <li>React</li>
+                <li>TypeScript</li>
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <span class="stack-label">Mobile App</span>
+              <div class="tag-list">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <span class="stack-label">Backend &amp; API</span>
+              <div class="tag-list">
+                <li>Node.js</li>
+                <li>Express</li>
+              </div>
+            </div>
+
+            <div class="stack-group">
+              <span class="stack-label">Auth &amp; Database</span>
+              <div class="tag-list">
+                <li>Firebase Authentication</li>
+                <li>Cloud Firestore</li>
+              </div>
+            </div>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <!-- Student Work Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Work History</span>
+            <h2>Student Work Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">August 2025 – December 22, 2025</span>
+              <span class="badge-outline">On-Campus Role</span>
+            </div>
+            <h3>Student Assistant | BED Laboratory Assistant</h3>
+            <ul class="bullet-list">
+              <li>
+                Coordinated with teachers and fellow assistants to support day-to-day classroom and
+                laboratory activities.
+              </li>
+              <li>
+                Prepared documents and other required papers for submission to the Basic Education
+                Business Office.
+              </li>
+              <li>
+                Prepared equipment and materials for Biology, Chemistry, and Physics laboratory
+                activities.
+              </li>
+              <li>
+                Assisted in supervising students and maintaining an orderly learning environment while
+                following teachers' instructions.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Online Course Certificates -->
+    <section class="section section-alt" id="certificates">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Continuous Learning</span>
+            <h2>Online Course Certificates</h2>
+          </div>
+          <p class="section-note">Coursework completed: March 2024 – May 202_</p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card">
+            <span class="cert-domain">IoT &amp; Hardware</span>
+            <h3>The Internet of Things and Embedded Systems</h3>
+            <p>IoT architecture, hardware-software integration, and sensing environments.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-domain">Web Development</span>
+            <h3>Front-End Development</h3>
+            <p>Responsive web layouts using HTML and interactive JavaScript.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-domain">Java Programming</span>
+            <h3>Object-Oriented Programming with Java</h3>
+            <p>Core OOP principles: inheritance, encapsulation, polymorphism, and abstraction.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-domain">Server &amp; APIs</span>
+            <h3>Backend Development and API Creation</h3>
+            <p>Server-side routing and RESTful API endpoint design.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-domain">Databases</span>
+            <h3>Managing Big Data with MySQL</h3>
+            <p>Relational queries, data aggregation, and SQL optimization.</p>
+          </article>
+
+          <article class="cert-card">
+            <span class="cert-domain">Systems &amp; SQL</span>
+            <h3>Tools of the Trade: Linux and SQL</h3>
+            <p>Linux command line, file management, and relational database operations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Academic Background</span>
+            <h2>Education</h2>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="timeline-date">2023 – 2027 (Expected)</span>
+              <span class="badge-accent">College</span>
+            </div>
+            <h3>Manuel S. Enverga University Foundation</h3>
+            <p class="edu-degree">Bachelor of Science in Information Technology</p>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-top">
+              <span class="timeline-date">2018 – 2023</span>
+              <span class="badge-outline">Secondary</span>
+            </div>
+            <h3>Maryhill College, Inc.</h3>
+            <p class="edu-degree">Junior and Senior High School</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Resume Download CTA -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-banner">
+          <div>
+            <span class="section-kicker">Get in Touch</span>
+            <h2>Let's Connect</h2>
+            <p>
+              Open to academic collaborations, internship opportunities, and software or IT
+              support roles. Download a copy of my resume or reach out directly via email.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:donprivado7@gmail.com">
+              Email donprivado7@gmail.com
+            </a>
+            <a
+              class="btn btn-secondary"
+              href="./Don_Elijah_Privado_Resume.pdf"
+              download="Don_Elijah_Privado_Resume.pdf"
+            >
+              Download Resume (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> Don Elijah L. Privado. Built with clean HTML, CSS, and JavaScript.</p>
+      <div class="footer-links">
+        <a href="mailto:donprivado7@gmail.com">Email</a>
+        <a href="./resume.html" target="_blank" rel="noopener">Printable Resume</a>
+        <a href="./Don_Elijah_Privado_Resume.pdf" download="Don_Elijah_Privado_Resume.pdf">Download PDF</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>

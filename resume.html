@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Don Elijah L. Privado — Portfolio Resume</title>
+  <style>
+    @page {
+      size: letter;
+      margin: 0.3in;
+    }
+
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --surface-card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-bright: #2dd4bf;
+      --accent-soft: #ccfbf1;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #e2e8f0;
+      color: var(--ink);
+      font-family: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      font-size: 8.6pt;
+      line-height: 1.38;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .toolbar {
+      max-width: 8.5in;
+      margin: 14px auto 0;
+      padding: 10px 14px;
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 8px;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: #f8fafc;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font: inherit;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .toolbar button.primary {
+      background: #0f766e;
+      border-color: #0f766e;
+    }
+
+    .sheet {
+      width: 8.5in;
+      min-height: 11in;
+      margin: 12px auto 26px;
+      padding: 0.32in;
+      background: #ffffff;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.14);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Hero Card */
+    .hero-card {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .monogram {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: #0f766e;
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 11pt;
+      flex-shrink: 0;
+    }
+
+    .hero-top h1 {
+      margin: 0;
+      font-size: 16.5pt;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .role-pill {
+      display: inline-block;
+      margin-top: 3px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(45, 212, 191, 0.16);
+      color: #5eead4;
+      font-size: 7.8pt;
+      font-weight: 700;
+    }
+
+    .contact-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      justify-content: flex-end;
+    }
+
+    .chip {
+      padding: 4px 9px;
+      border-radius: 7px;
+      background: #1e293b;
+      border: 1px solid #334155;
+      color: #e2e8f0;
+      font-size: 8pt;
+      text-decoration: none;
+    }
+
+    .hero-summary {
+      margin: 0;
+      color: #cbd5e1;
+      font-size: 8.4pt;
+      line-height: 1.4;
+    }
+
+    /* Section Headers */
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 5px;
+    }
+
+    .sec-head h2 {
+      margin: 0;
+      font-size: 9.2pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .sec-note {
+      font-size: 7.7pt;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    /* Cards & Tags */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 10px;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .skill-wide {
+      grid-column: 1 / -1;
+    }
+
+    .card-title {
+      margin: 0 0 5px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+    }
+
+    .tag {
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      font-size: 7.7pt;
+      font-weight: 600;
+      color: #1e293b;
+    }
+
+    /* Project Showcase */
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 12px;
+    }
+
+    .badge-row {
+      display: flex;
+      gap: 5px;
+      margin-bottom: 4px;
+    }
+
+    .badge-teal {
+      padding: 1.5px 7px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 7.2pt;
+      font-weight: 700;
+    }
+
+    .badge-outline {
+      padding: 1.5px 7px;
+      border-radius: 999px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 7.2pt;
+      font-weight: 600;
+    }
+
+    .project-title {
+      margin: 0 0 4px;
+      font-size: 9.2pt;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .project-desc {
+      margin: 0 0 6px;
+      color: var(--muted);
+      font-size: 8.1pt;
+    }
+
+    .module-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4px;
+    }
+
+    .module-pill {
+      padding: 3px 6px;
+      border-radius: 6px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      font-size: 7.6pt;
+      font-weight: 600;
+    }
+
+    .module-pill span {
+      color: var(--accent);
+      font-weight: 800;
+      margin-right: 4px;
+    }
+
+    .stack-panel {
+      border-left: 1px solid var(--border);
+      padding-left: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .stack-group-label {
+      font-size: 7.2pt;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+
+    /* Experience */
+    .exp-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .exp-head h3 {
+      margin: 0;
+      font-size: 9.1pt;
+    }
+
+    .bullet-list {
+      margin: 0;
+      padding-left: 14px;
+      color: #334155;
+      font-size: 8.1pt;
+      display: grid;
+      gap: 2px;
+    }
+
+    /* Certificates */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+
+    .cert-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 6px 8px;
+    }
+
+    .cert-domain {
+      display: block;
+      font-size: 7pt;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+
+    .cert-card h3 {
+      margin: 0 0 2px;
+      font-size: 8.1pt;
+      line-height: 1.22;
+    }
+
+    .cert-card p {
+      margin: 0;
+      font-size: 7.5pt;
+      color: var(--muted);
+      line-height: 1.28;
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .edu-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2px;
+    }
+
+    .edu-date {
+      font-size: 7.6pt;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .edu-school {
+      margin: 0;
+      font-size: 8.7pt;
+      font-weight: 700;
+    }
+
+    .edu-degree {
+      margin: 1px 0 0;
+      font-size: 8pt;
+      color: var(--muted);
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .toolbar {
+        display: none;
+      }
+
+      .sheet {
+        width: 100%;
+        min-height: auto;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>Portfolio-Matched Resume View — Don Elijah L. Privado</span>
+    <div class="toolbar-actions">
+      <a href="./index.html">Back to Portfolio</a>
+      <a href="./Don_Elijah_Privado_Resume.pdf" download="Don_Elijah_Privado_Resume.pdf">Download PDF</a>
+      <button type="button" class="primary" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="sheet">
+    <!-- Hero Banner -->
+    <header class="hero-card">
+      <div class="hero-top">
+        <div class="brand-row">
+          <div class="monogram">DP</div>
+          <div>
+            <h1>Don Elijah L. Privado</h1>
+            <span class="role-pill">Information Technology Student • BSIT (2023 – 2027 Expected)</span>
+          </div>
+        </div>
+        <div class="contact-chips">
+          <a class="chip" href="mailto:donprivado7@gmail.com">donprivado7@gmail.com</a>
+          <span class="chip">LinkedIn Profile</span>
+        </div>
+      </div>
+      <p class="hero-summary">
+        Information Technology student at Manuel S. Enverga University Foundation with academic and
+        project experience in web and mobile application development, database management, and
+        API-based systems. Familiar with JavaScript, HTML, Java, Flutter, SwiftUI, Django, Firebase,
+        SQL, and Linux. A detail-oriented team player with strong communication skills,
+        problem-solving ability, and experience supporting laboratory and classroom operations.
+      </p>
+    </header>
+
+    <!-- Technical Skills -->
+    <section>
+      <div class="sec-head">
+        <h2>Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="card">
+          <div class="card-title">Programming &amp; Web</div>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+            <span class="tag">Java</span>
+            <span class="tag">Django</span>
+            <span class="tag">REST API fundamentals</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">Mobile Development</div>
+          <div class="tags">
+            <span class="tag">Flutter</span>
+            <span class="tag">SwiftUI</span>
+            <span class="tag">Kotlin</span>
+            <span class="tag">Jetpack Compose</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">Database &amp; Backend</div>
+          <div class="tags">
+            <span class="tag">MySQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Firebase Authentication</span>
+            <span class="tag">Cloud Firestore</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-title">Platforms &amp; Tools</div>
+          <div class="tags">
+            <span class="tag">Linux command line</span>
+            <span class="tag">Microsoft Office</span>
+            <span class="tag">Outlook</span>
+          </div>
+        </div>
+        <div class="card skill-wide">
+          <div class="card-title">Professional</div>
+          <div class="tags">
+            <span class="tag">Problem-solving</span>
+            <span class="tag">Communication</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Time management</span>
+            <span class="tag">Attention to detail</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Project -->
+    <section>
+      <div class="sec-head">
+        <h2>Academic Project</h2>
+      </div>
+      <div class="project-card">
+        <div>
+          <div class="badge-row">
+            <span class="badge-teal">Capstone Project</span>
+            <span class="badge-outline">Shared Web &amp; Mobile Platform</span>
+          </div>
+          <h3 class="project-title">
+            Web and Mobile-Based Slaughterhouse Market Monitoring for Local Government Meat
+            Distribution
+          </h3>
+          <p class="project-desc">
+            Contributing to a shared web and mobile platform designed to support slaughterhouse record
+            management and local government meat distribution monitoring.
+          </p>
+          <div class="module-grid">
+            <div class="module-pill"><span>01</span>Animal and slaughter records</div>
+            <div class="module-pill"><span>02</span>Vendor information</div>
+            <div class="module-pill"><span>03</span>Delivery monitoring</div>
+            <div class="module-pill"><span>04</span>Invoices and payments</div>
+            <div class="module-pill"><span>05</span>Administrative reports</div>
+          </div>
+        </div>
+        <div class="stack-panel">
+          <div>
+            <div class="stack-group-label">Web Frontend</div>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+            </div>
+          </div>
+          <div>
+            <div class="stack-group-label">Mobile App</div>
+            <div class="tags">
+              <span class="tag">Kotlin</span>
+              <span class="tag">Jetpack Compose</span>
+            </div>
+          </div>
+          <div>
+            <div class="stack-group-label">Backend &amp; API</div>
+            <div class="tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+            </div>
+          </div>
+          <div>
+            <div class="stack-group-label">Auth &amp; Database</div>
+            <div class="tags">
+              <span class="tag">Firebase Authentication</span>
+              <span class="tag">Cloud Firestore</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Work Experience -->
+    <section>
+      <div class="sec-head">
+        <h2>Student Work Experience</h2>
+      </div>
+      <div class="card">
+        <div class="exp-head">
+          <h3>Student Assistant | BED Laboratory Assistant</h3>
+          <div>
+            <span class="badge-teal">August 2025 – December 22, 2025</span>
+            <span class="badge-outline">On-Campus Role</span>
+          </div>
+        </div>
+        <ul class="bullet-list">
+          <li>Coordinated with teachers and fellow assistants to support day-to-day classroom and laboratory activities.</li>
+          <li>Prepared documents and other required papers for submission to the Basic Education Business Office.</li>
+          <li>Prepared equipment and materials for Biology, Chemistry, and Physics laboratory activities.</li>
+          <li>Assisted in supervising students and maintaining an orderly learning environment while following teachers' instructions.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Online Course Certificates -->
+    <section>
+      <div class="sec-head">
+        <h2>Online Course Certificates</h2>
+        <span class="sec-note">Coursework completed: March 2024 – May 202_</span>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <span class="cert-domain">IoT &amp; Hardware</span>
+          <h3>The Internet of Things and Embedded Systems</h3>
+          <p>IoT architecture, hardware-software integration, and sensing environments.</p>
+        </div>
+        <div class="cert-card">
+          <span class="cert-domain">Web Development</span>
+          <h3>Front-End Development</h3>
+          <p>Responsive web layouts using HTML and interactive JavaScript.</p>
+        </div>
+        <div class="cert-card">
+          <span class="cert-domain">Java Programming</span>
+          <h3>Object-Oriented Programming with Java</h3>
+          <p>Core OOP principles: inheritance, encapsulation, polymorphism, and abstraction.</p>
+        </div>
+        <div class="cert-card">
+          <span class="cert-domain">Server &amp; APIs</span>
+          <h3>Backend Development and API Creation</h3>
+          <p>Server-side routing and RESTful API endpoint design.</p>
+        </div>
+        <div class="cert-card">
+          <span class="cert-domain">Databases</span>
+          <h3>Managing Big Data with MySQL</h3>
+          <p>Relational queries, data aggregation, and SQL optimization.</p>
+        </div>
+        <div class="cert-card">
+          <span class="cert-domain">Systems &amp; SQL</span>
+          <h3>Tools of the Trade: Linux and SQL</h3>
+          <p>Linux command line, file management, and relational database operations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section>
+      <div class="sec-head">
+        <h2>Education</h2>
+      </div>
+      <div class="edu-grid">
+        <div class="card">
+          <div class="edu-top">
+            <span class="edu-date">2023 – 2027 (Expected)</span>
+            <span class="badge-teal">College</span>
+          </div>
+          <div class="edu-school">Manuel S. Enverga University Foundation</div>
+          <div class="edu-degree">Bachelor of Science in Information Technology</div>
+        </div>
+        <div class="card">
+          <div class="edu-top">
+            <span class="edu-date">2018 – 2023</span>
+            <span class="badge-outline">Secondary</span>
+          </div>
+          <div class="edu-school">Maryhill College, Inc.</div>
+          <div class="edu-degree">Junior and Senior High School</div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
