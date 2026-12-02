@@ -12,14 +12,14 @@
   }
 
   // Theme initialization (defaults to soft charcoal-black)
-  const savedTheme = localStorage.getItem("portfolio-theme");
+  const savedTheme = localStorage.getItem("portfolio-theme-v2");
   root.setAttribute("data-theme", savedTheme || "dark");
 
   if (themeToggle) {
     themeToggle.addEventListener("click", () => {
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
-      localStorage.setItem("portfolio-theme", next);
+      localStorage.setItem("portfolio-theme-v2", next);
     });
   }
 
@@ -56,6 +56,9 @@
         const category = card.getAttribute("data-category");
         const visible = filter === "all" || category === filter;
         card.classList.toggle("is-hidden", !visible);
+        if (visible) {
+          card.classList.add("is-revealed");
+        }
       });
     });
   });
@@ -74,6 +77,35 @@
       card.style.setProperty("--my", `${y.toFixed(1)}%`);
     });
   });
+
+  // Scroll-triggered reveal animation once link is opened
+  const revealTargets = document.querySelectorAll(
+    ".section-head, .skill-card, .project-showcase, .timeline-card, .cert-card, .edu-card, .contact-banner"
+  );
+
+  if (revealTargets.length) {
+    revealTargets.forEach((el, index) => {
+      el.classList.add("reveal-on-scroll");
+      el.style.setProperty("--reveal-delay", `${(index % 4) * 70}ms`);
+    });
+
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add("is-revealed");
+            obs.unobserve(entry.target);
+          });
+        },
+        { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
+      );
+
+      revealTargets.forEach((el) => revealObserver.observe(el));
+    } else {
+      revealTargets.forEach((el) => el.classList.add("is-revealed"));
+    }
+  }
 
   // Toast helper & email copy
   let toastTimer = null;
