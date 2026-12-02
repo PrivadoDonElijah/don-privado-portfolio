@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DP">
   <defs>
     <linearGradient id="dpBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1f2430" />
-      <stop offset="100%" stop-color="#161922" />
+      <stop offset="0%" stop-color="#1d222c" />
+      <stop offset="100%" stop-color="#13161c" />
     </linearGradient>
     <linearGradient id="dpAccent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#9ab8ff" />
-      <stop offset="100%" stop-color="#5d88e8" />
+      <stop offset="0%" stop-color="#72cfc1" />
+      <stop offset="100%" stop-color="#409e90" />
     </linearGradient>
   </defs>
   <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#dpBg)" stroke="url(#dpAccent)" stroke-width="3" />
@@ -15,7 +15,7 @@
     y="53%"
     text-anchor="middle"
     dominant-baseline="middle"
-    fill="#7aa2f7"
+    fill="#52b7a8"
     font-family="Inter, Segoe UI, Arial, sans-serif"
     font-size="27"
     font-weight="800"

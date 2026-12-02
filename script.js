@@ -11,16 +11,28 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  // Theme initialization (defaults to Calm Midnight Slate & Soft Sky)
-  const savedTheme = localStorage.getItem("portfolio-theme-v3");
+  // Theme initialization (defaults to Softer Charcoal + Muted Teal)
+  const savedTheme = localStorage.getItem("portfolio-theme-v4");
   root.setAttribute("data-theme", savedTheme || "dark");
 
   if (themeToggle) {
     themeToggle.addEventListener("click", () => {
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
-      localStorage.setItem("portfolio-theme-v3", next);
+      localStorage.setItem("portfolio-theme-v4", next);
     });
+  }
+
+  // Opening animation cleanup
+  const introSplash = document.getElementById("intro-splash");
+  if (introSplash) {
+    const dismissSplash = () => introSplash.remove();
+    introSplash.addEventListener("animationend", (event) => {
+      if (event.animationName === "introCurtainOut") {
+        dismissSplash();
+      }
+    });
+    window.setTimeout(dismissSplash, 2200);
   }
 
   // Mobile menu toggle
