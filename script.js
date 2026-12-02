@@ -11,15 +11,15 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  // Theme initialization (defaults to soft charcoal-black)
-  const savedTheme = localStorage.getItem("portfolio-theme-v2");
+  // Theme initialization (defaults to Calm Midnight Slate & Soft Sky)
+  const savedTheme = localStorage.getItem("portfolio-theme-v3");
   root.setAttribute("data-theme", savedTheme || "dark");
 
   if (themeToggle) {
     themeToggle.addEventListener("click", () => {
       const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
       root.setAttribute("data-theme", next);
-      localStorage.setItem("portfolio-theme-v2", next);
+      localStorage.setItem("portfolio-theme-v3", next);
     });
   }
 
@@ -65,7 +65,7 @@
 
   // Mouse-tracking glow across portfolio cards
   const hoverCards = document.querySelectorAll(
-    ".hero-card, .skill-card, .project-showcase, .timeline-card, .cert-card, .edu-card, .contact-banner"
+    ".hero-photo-card, .hero-card, .skill-card, .project-showcase, .timeline-card, .cert-card, .edu-card, .contact-banner"
   );
 
   hoverCards.forEach((card) => {
